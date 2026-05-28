@@ -1,0 +1,17 @@
+{
+  "employees": [
+    {
+      "id": "2",
+      "name": "Maria Lopez",
+      "email": "maria@gmail.com",
+      "position": "Designer"
+    },
+    {
+      "name": "Carlos Ruiz",
+      "email": "carlos@gmail.com",
+      "position": "Supervisor",
+      "id": "frGxXCFIMFg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
